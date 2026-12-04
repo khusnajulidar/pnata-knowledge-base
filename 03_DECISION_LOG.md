@@ -26,6 +26,15 @@ Keputusan baru yang eksplisit mengalahkan catatan lama yang bertentangan. Jangan
 - ACTIVE: mockup menjadi template visual; teks, pilihan, tombol, status, feedback dapat dinamis; kualitas harus setara mockup.
 - Ketentuan khusus yang tidak bertentangan (mis. Peta Lima Misi, mekanik, materi, audio) tetap berlaku.
 
+## Activity Book Salat
+- APPROVED: 10 halaman, kelas 1–2 SD, produk digital.
+- ACTIVE: materi agama dan teks Arab/harakat wajib diverifikasi.
+- ACTIVE: hasil gambar final tanpa logo/watermark; pengguna menambahkan manual.
+- ACTIVE (khusus Salat): A4 portrait, PNG high-quality; target terdahulu 1055×1491 px (verifikasi saat export).
+- APPROVED: H1–2; H4 konsep disetujui.
+- ACTIVE: Activity Book destination hanya Salat; Wudhu dikeluarkan.
+- ACTIVE: source repo dipertahankan sampai migrasi aset diverifikasi.
+
 ## Cinta Rasul — keputusan pengguna 2–3 Des 2026
 Bila bertentangan dengan Mockup 05 v1.7 (tanpa tombol Bantuan; DEL hanya kotak terpilih; keyboard 7 kolom), keputusan di bawah yang berlaku.
 - APPROVED: pola bantuan berbeda per permainan. TTS: tombol 💡 membuka 1 huruf pada kotak yang disorot; huruf terkunci dan tidak bisa diubah atau dihapus. Berburu Kata: dua tingkat (huruf awal dan jumlah huruf, lalu kata penuh; ditandai 💡). Pasangkan Tokoh dan Kisahnya: tanpa bantuan.
