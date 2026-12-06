@@ -31,6 +31,16 @@ Jangan menggambarkan Rasulullah ﷺ atau Shahabat. Bonus ulama: jangan buat waja
 ## QA dan versioning
 Pisahkan data/logika/UI/aset. Uji touch dan pointer, responsivitas, audio, navigasi, benar/salah, progres, LocalStorage, reload. Jangan mengklaim QA jika belum diuji. Tentukan build authoritative sebelum mengedit; jangan menebak dari nama “final”. Gunakan commit message deskriptif.
 
+## Alur GitHub — berlaku untuk semua proyek
+Ditetapkan pengguna pada 6 Des 2026. Menggantikan aturan lama "perubahan lewat branch dan PR".
+1. Perubahan yang sudah pasti dan sudah disetujui pengguna langsung di-commit ke branch utama (main). Tidak perlu branch atau PR baru. Satu commit deskriptif per perubahan; laporkan tautan commit.
+2. Eksperimen, usulan yang belum disetujui, atau mekanik yang belum diputuskan tidak boleh masuk ke main. Tanyakan lebih dulu, atau simpan sebagai berkas di chat.
+3. Jangan membuat branch baru untuk setiap revisi. Jika branch benar-benar perlu (pekerjaan besar yang belum disetujui), pakai satu branch aktif per proyek, beri tahu pengguna nama dan alasannya, lalu merge atau hapus segera setelah disetujui.
+4. Sebelum mengedit, ambil berkas asli dari main; jangan menulis ulang dari memori. Ubah seminimal mungkin dan periksa hasilnya lewat commit, diff, atau sha. Jangan menimpa kerja lain atau menghapus bagian yang tidak diminta.
+5. Berkas yang diunggah pengguna harus dicocokkan dulu dengan sha di main (git hash-object). Jika tidak cocok, berkas itu bukan versi terbaru: minta pengguna mengunduh "Raw" dari main, jangan memakai berkas yang salah.
+6. Alat GitHub tidak bisa mengunggah berkas biner (gambar, font). Pengguna mengunggahnya lewat halaman Upload di GitHub web, lalu Claude memeriksa sha-nya.
+7. Jika sebuah perubahan bertentangan dengan keputusan yang sudah tercatat, hentikan dan tanyakan; jangan langsung commit.
+
 ## Kolaborasi
 Ringkas pemahaman sebelum perubahan besar. Ajukan satu pertanyaan terpenting jika memang perlu. Laporkan yang dilakukan, belum dilakukan, dan bukti. Pertahankan provenance file/repo/path/branch/commit/tanggal.
 
