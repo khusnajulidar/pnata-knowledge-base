@@ -1,17 +1,17 @@
 # 10 — Session Checkpoint
 
-**Diperbarui:** 6 Desember 2026 (WIB)
+**Diperbarui:** 8 Desember 2026 (WIB)
 **Fungsi:** titik lanjut untuk sesi Claude berikutnya, termasuk di akun Claude yang berbeda. Perbarui file ini setiap selesai satu tahap kerja; jangan menumpuk banyak versi. Versi 24 Nov 2026 (audit TTS Pilot 02) masih ada di riwayat commit.
 
 ## Cara melanjutkan (untuk Claude di sesi baru)
 1. Baca `README.md`, `00_MASTER_INDEX.md`, `05_AI_WORKING_RULES.md` (termasuk bagian "Alur GitHub"), `08_CLAUDE_PROJECT_SETUP.md`, lalu file ini.
 2. Ringkas pemahaman ke pengguna dan ajukan satu pertanyaan terpenting. Jangan mengubah keputusan yang sudah tercatat tanpa konfirmasi.
-3. Alur GitHub (ditetapkan pengguna 6 Des 2026): perubahan yang pasti dan sudah disetujui langsung ke `main`; tidak ada branch baru untuk setiap revisi. Detail di `05`.
+3. Alur GitHub (ditetapkan pengguna pada Des 2026): perubahan yang pasti dan sudah disetujui langsung ke `main`; tidak ada branch baru untuk setiap revisi. Detail di `05`.
 4. Bahasa kerja: Indonesia. Pengguna menyapa dengan "antum/ana". Sampaikan status singkat pada tugas panjang.
 5. Alat GitHub (bila tersedia di sesi) bisa membaca dan menulis berkas teks. Tidak bisa mengunggah berkas biner (gambar, audio, font): pengguna mengunggah lewat halaman Upload di GitHub web. Formulir buat/ubah PR dari alat harus di-Submit oleh pengguna, dan PR draf tidak bisa digabung sebelum "Ready for review". Selalu cocokkan sha berkas dengan `git hash-object`.
 6. Jangan menyalin ulang berkas besar dari memori. Ambil dari `main`, ubah seminimal mungkin, lalu verifikasi sha.
 
-## Status proyek: Petualangan Cinta Rasul — versi 1 TERBIT (6 Des 2026)
+## Status proyek: Petualangan Cinta Rasul — versi 1 TERBIT (diperiksa 8 Des 2026)
 - **Alamat game:** https://khusnajulidar.github.io/cinta-rasul-game/ (GitHub Pages, branch `main`, folder root).
 - **Repo game:** `khusnajulidar/cinta-rasul-game` (publik). Akar: `index.html`, `data-tts.js`, `data-bk.js`, `data-bkx.js`, `data-mt.js`, `README.md`, folder `aset/` (peta, 6 ikon, 4 latar, latar pembuka, logo, font Nunito, 2 suara latar).
 - Hash `index.html` final: `34f07c9448646c867264c4452b4daecc0651834e` (mode uji `?buka=semua` sudah dimatikan).
@@ -19,7 +19,7 @@
 - **Pengujian:** uji otomatis Chromium (ponsel 390 px) dengan data soal asli menyelesaikan semua 6 TTS, 6 Berburu Kata, 6 Matching, 2 Misi Khusus, dan 2 Bonus (profil Adik dan Kakak): masing-masing 9 bintang, nol galat JS, nol 404. Pengguna menguji di ponsel asli dan menyatakan baik. Kenyaringan suara belum bisa dinilai Claude; iPhone belum diuji.
 - **Repo lama** `khusnajulidar/pnata-digital-projects`: PR #3 (alat dan data), #4 (game), #5 (perbaikan bank `.md`, README 9 bintang/tujuh ulama) sudah digabung ke `main`. Salinan game lama di `petualangan-cinta-rasul/game/` adalah versi sebelum suara dan keyboard (masih dengan `?buka=semua`); rujukan terbaru ada di repo `cinta-rasul-game`.
 
-## Keputusan pengguna terbaru (5–6 Des 2026)
+## Keputusan pengguna terbaru (5–8 Des 2026)
 1. Alur GitHub: perubahan pasti dan disetujui langsung ke `main`, tanpa branch per revisi (dicatat di `05`).
 2. Bintang: 9 (satu per permainan utama). Bonus dan Misi Khusus memberi lencana, bukan bintang. Bonus Kakak 7 pasangan, Adik 5.
 3. Suara: efek dan latar langsung hidup bawaan; bisa dimatikan di Progres.
@@ -29,7 +29,7 @@
 7. Gaya visual: Soft 3D Playful; tanpa manusia, wajah, siluet, hewan, teks, atau kaligrafi pada aset.
 
 ## Tindakan tertunda / perlu keputusan pengguna
-- `03_DECISION_LOG.md`: keputusan 2–3 Des (branch `catatan/keputusan-cinta-rasul-2026-12-03`) belum digabung ke `main`, dan keputusan 5–6 Des di atas belum dicatat di sana.
+- `03_DECISION_LOG.md`: keputusan 2–3 Des (branch `catatan/keputusan-cinta-rasul-2026-12-03`) belum digabung ke `main`, dan keputusan 5–8 Des di atas belum dicatat di sana.
 - Materi bank soal: nomor hadis/ayat **tidak diverifikasi independen oleh Claude**; disarankan ditinjau ustadz/pakar sebelum diedarkan luas. README repo game masih menyebut bank sebagai draf.
 - File bank `.md` yang belum disamakan ejaannya (Abu Bakar, sahabat, Thalib, binti): Matching W1–3, Berburu Kata W3, Bonus, audit gabungan, master index.
 - Salinan lama di repo `pnata-digital-projects` (folder game dan Pages) bisa membingungkan; opsi: biarkan, hapus folder, atau jadikan repo private (cek dulu tautan Netlify).
