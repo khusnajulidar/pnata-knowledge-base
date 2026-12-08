@@ -32,7 +32,7 @@ Jangan menggambarkan Rasulullah ﷺ atau Shahabat. Bonus ulama: jangan buat waja
 Pisahkan data/logika/UI/aset. Uji touch dan pointer, responsivitas, audio, navigasi, benar/salah, progres, LocalStorage, reload. Jangan mengklaim QA jika belum diuji. Tentukan build authoritative sebelum mengedit; jangan menebak dari nama “final”. Gunakan commit message deskriptif.
 
 ## Alur GitHub — berlaku untuk semua proyek
-Ditetapkan pengguna pada 6 Des 2026. Menggantikan aturan lama "perubahan lewat branch dan PR".
+Ditetapkan pengguna pada Desember 2026. Menggantikan aturan lama "perubahan lewat branch dan PR".
 1. Perubahan yang sudah pasti dan sudah disetujui pengguna langsung di-commit ke branch utama (main). Tidak perlu branch atau PR baru. Satu commit deskriptif per perubahan; laporkan tautan commit.
 2. Eksperimen, usulan yang belum disetujui, atau mekanik yang belum diputuskan tidak boleh masuk ke main. Tanyakan lebih dulu, atau simpan sebagai berkas di chat.
 3. Jangan membuat branch baru untuk setiap revisi. Jika branch benar-benar perlu (pekerjaan besar yang belum disetujui), pakai satu branch aktif per proyek, beri tahu pengguna nama dan alasannya, lalu merge atau hapus segera setelah disetujui.
