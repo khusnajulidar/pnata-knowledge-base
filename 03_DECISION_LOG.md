@@ -49,11 +49,21 @@ Bila bertentangan dengan Mockup 05 v1.7 (tanpa tombol Bantuan; DEL hanya kotak t
 - ACTIVE (asumsi desain, dapat diubah): Misi Khusus Berburu Kata: W2 Adik 11 Ummahatul Mukminin; W3 Kakak sepuluh sahabat yang dikabarkan masuk surga. Muncul setelah Berburu Kata wilayah itu selesai; hadiah lencana terpisah dari 9 bintang. Petunjuk misi masih perlu diaudit.
 - ACTIVE: mode uji `?buka=semua` dihapus pada versi final.
 
+## Cinta Rasul — keputusan pengguna 5–8 Des 2026 dan status terbit
+- ACTIVE: Cinta Rasul versi 1 TERBIT di https://khusnajulidar.github.io/cinta-rasul-game/ (repo publik `khusnajulidar/cinta-rasul-game`, GitHub Pages). Mode uji `?buka=semua` sudah dihapus dari versi terbit.
+- APPROVED: bintang tetap 9; Wilayah Bonus dan Misi Khusus memberi lencana, bukan bintang. Bonus Kakak 7 pasangan, Adik 5. README disesuaikan.
+- APPROVED: efek suara benar/salah dan suara latar (angin padang pasir; air dan burung di W2, W3, Bonus) menyala bawaan dan dapat dimatikan di jendela Progres. Keyboard fisik berlaku di TTS.
+- APPROVED: HEX dan font Cinta Rasul dikunci. Palet: sand `#F3E4C8`, sandstone `#C98F5A`, oasis `#397A59`, deep palm `#24513F`, sky `#82C5D9`, teal `#347F83`, gold `#E6B957`, ink `#293B37`, ivory `#FFF8EB`. Font: Nunito (Baloo 2 tidak dipakai).
+- APPROVED: warna status yang diusulkan (benar `#2F6F4E`, salah `#B5482F`, nonaktif `#9A8F7C`, outline `#7A4F2A`) tidak diterapkan; warna status yang sudah berjalan di game dipertahankan.
+- APPROVED: hosting GitHub Pages dengan alamat github.io, satu repo publik per game. Netlify tidak dipakai (deploy produksi dijeda). Domain sendiri tidak dipakai sekarang.
+- APPROVED: alur GitHub: perubahan pasti dan disetujui langsung ke main, tanpa branch per revisi (lihat 05_AI_WORKING_RULES.md).
+- ACTIVE: salinan game lama di `pnata-digital-projects` dihapus (8 Des 2026); game baru dibuat di repo tersendiri.
+
 ## Perbedaan standar visual
 Panduan source Salat lebih ketat: bila karakter manusia digunakan, tanpa mata/alis, tanpa leher, anak laki-laki memakai gamis/thobe panjang menutup aurat. Panduan induk Activity Book memperbolehkan karakter tanpa mata/alis bila diperlukan, hewan bukan standar dan perlu keputusan khusus. Untuk produk Salat, ikuti panduan khusus Salat.
 
 ## Butir yang perlu verifikasi
-- RESOLVED 3 Des 2026: bonus Kakak 7 tokoh (Syaikh Bakr Abu Zayd dikeluarkan). README Cinta Rasul perlu disesuaikan dari "delapan ulama".
-- Status final bank 126 butir versus proofreading/sumber yang masih terbuka.
+- RESOLVED 3 Des 2026: bonus Kakak 7 tokoh (Syaikh Bakr Abu Zayd dikeluarkan). README Cinta Rasul sudah disesuaikan dari "delapan ulama" (PR #5, 8 Des 2026).
+- Status final bank 126 butir versus proofreading/sumber yang masih terbuka; nomor hadis/ayat belum diverifikasi independen dan disarankan ditinjau ustadz/pakar sebelum diedarkan luas.
 - File HTML authoritative Hijaiyah.
-- Status implementasi/testing terbaru Adab Makan dan Cinta Rasul.
+- Status implementasi/testing terbaru Adab Makan. Cinta Rasul: terbit dan lolos uji otomatis serta uji ponsel pengguna (8 Des 2026); kenyaringan suara dan iPhone belum diuji.
